@@ -4,7 +4,7 @@ For now, at least until I get the plugin more fleshed out, the hook database tab
 
 So, before we get into the individual hooks, let's talk a bit about the structure your `hook_tokens` information **HAS** to be in. When I say **has** to, I really mean it. I'm not saying stuff will break, I'm just saying stuff won't work. Here's an example of what the Instagram `hook_tokens` field should look like:
 
-`user_id:91936827,access_token:91936827.c7b465d.5e71e0f7d4654d2947j1tsmb1d9d1d53
+`user_id:91936827,access_token:91936827.c7b465d.5e71e0f7d4654d2947j1tsmb1d9d1d53`
 
 Notice there are no spaces? Notice how the option and the parameter are split by a semicolon(:)? Notice how each item is split by a comma(,)? Yeah. Let's keep it that way, or you'll get angry with me and I won't be able to do anything about it and we may never speak again.
 
