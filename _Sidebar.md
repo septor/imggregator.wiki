@@ -1,7 +1,7 @@
 # Pages
 
 * [Home](https://github.com/septor/imggregator/wiki/)
-* [Adding a New Hook](https://github.com/septor/imggregator/wiki/Adding+a+New+Hook)
+* [Introduction to Hooks](https://github.com/septor/imggregator/wiki/Introducton-to-Hooks)
 
 # Hooks
 
