@@ -5,3 +5,4 @@ Below this paragraph is a list of supported Hooks. Clicking into a Hook will exp
 Here's a list of supported Hooks. It will be updated as new Hooks are added.
 
 * [Instagram](https://github.com/septor/imggregator/wiki/Instagram+Hook)
+* [Flickr](https://github.com/septor/imggregator/wiki/Flickr+Hook)
