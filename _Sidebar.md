@@ -6,3 +6,4 @@
 # Hooks
 
 * [Instagram](https://github.com/septor/imggregator/wiki/Instagram+Hook)
+* [Flickr](https://github.com/septor/imggregator/wiki/Flickr+Hook)
